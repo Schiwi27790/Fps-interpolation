@@ -1,0 +1,16 @@
+# Compiled Android binaries & raw DEX dumps
+*.apk
+*.aab
+*.dex
+*.odex
+*.vdex
+*.ap_
+*.keystore
+*.jks
+
+# Decompiler / build outputs
+build/
+out/
+jadx-out/
+apktool-out/
+*.DS_Store
