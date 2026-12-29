@@ -1,0 +1,18 @@
+{
+  "versionName": "1.0.1",
+  "versionCode": 60,
+  "tag": "v1.0.1",
+  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.1",
+  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.1/GameZ-v1.0.1.apk",
+  "apkSha256": "8fd2ce4a324ac5f8e75926deb1e54d11889d1db94481229f06949696a8662f2e",
+  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.1/SHA256SUMS.txt",
+  "changelog": [
+    "Economy 2x VK11 compute budget fix: raises cutoff from 11.5 ms to 15.0 ms for Adreno 610 & Mali-G57 (sealed 2x cap kept) and auto-re-verifies stale v1.0.0 verdicts.",
+    "Benchmark-driven modern Imagination B-Series (BXM-8-256 on Dimensity 7020 / 7025) support — unlocks 2x Balanced Mode when verified, while legacy PowerVR Rogue stays rejected.",
+    "Persistent follow-verification progress saved synchronously across OS background kills (with reboot clock-reset safety).",
+    "Samsung Galaxy A55 (Exynos 1480 / Xclipse 530) mode-switch distortion fix: clears stale VK11 flow history, enforces 2-frame warmup, and tightens duplicate-frame filter for 30 FPS games."
+  ],
+  "prerelease": false,
+  "policy": "v1|seq=33|enabled=1|leaseH=24|minCode=42|latestCode=60|deadline=1798630485|issued=1798544087|msg=GameZ v1.0.1 is live with major compatibility, verification, and Xclipse stability fixes! Update now.",
+  "policySig": "7de48bd526dd20476157dbe15e51906c412cbed1d319c79ffb53a935516e68f79550077f5d6461da2158edc842a2f1098e9735b9b4c01553f4a14bd20d2ba800"
+}
